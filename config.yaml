@@ -1,0 +1,13 @@
+# PatchPilot config. SIE is OFF by default — the demos run on local
+# fallbacks with no credentials. Turn it on only after the SIE console
+# signup (https://console.superlinked.com, $20 free credits) and:
+#   export SIE_API_KEY=<key from the console — shown only once>
+#   export PATCHPILOT_SIE=1
+# Use a US-region key — EU keys cannot run inference yet.
+sie:
+  enabled: false
+  models:
+    extraction: knowledgator/gliformer-base-v1
+    classification: gliclass-large-v3
+    guardrails: qwen3guard-gen-4b
+    reranking: cross-encoder/ms-marco-MiniLM-L-6-v2

@@ -1,0 +1,7 @@
+# Core (demos run without these; SIE stays off and falls back locally)
+pytest>=8
+
+# SIE — install only when turning SIE on (needs Python 3.12+)
+# sie-sdk
+# PyYAML is optional: config.py parses config.yaml without it if missing.
+# pyyaml

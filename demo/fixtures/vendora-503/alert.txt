@@ -1,0 +1,5 @@
+ALERT: Vendora Pay AI is DOWN
+Service: vendorapay (Render)
+URL: https://vendorapay.onrender.com
+HTTP 503 Service Unavailable — first seen 30 Nov 2026
+Uptime check: 3 consecutive failures, 5 min apart
